@@ -11,7 +11,7 @@ KnowMe is a macOS menu bar utility built with Swift and SwiftUI. It gathers syst
 - **Bundle identifier**: `com.usefultoys.KnowMe`
 - **Minimum macOS**: 13.5
 - **Architecture**: Universal Binary (Apple Silicon + Intel)
-- **Distribution**: Direct download from usefultoys.me, not currently App Store compatible (see [App Store Path](#app-store-path) below)
+- **Distribution**: Direct download from GitHub Releases (github.com/riandolo/KnowMe/releases), not currently App Store compatible (see [App Store Path](#app-store-path) below)
 
 ---
 
@@ -213,7 +213,7 @@ Not yet finalized. Planned process (same as FileCatcher):
 1. Xcode → Signing & Capabilities → Developer Team, automatic signing
 2. Product → Archive
 3. Xcode Organizer → Distribute App → Direct Distribution (handles notarization automatically)
-4. Resulting signed, notarized DMG ready for hosting on usefultoys.me
+4. Resulting signed, notarized DMG ready to attach to a GitHub Release
 
 For informal testing before notarization, a `.app` exported with Copy App and zipped works: the first launch needs right-click → Open to get past Gatekeeper.
 

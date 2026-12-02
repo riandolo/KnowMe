@@ -20,7 +20,7 @@ A few situations where having everything in one glance comes in handy:
 
 ## Installation
 
-1. Download KnowMe from [usefultoys.me](https://usefultoys.me)
+1. Download KnowMe from the [Releases page on GitHub](https://github.com/riandolo/KnowMe/releases)
 2. Open the downloaded file and drag **KnowMe** into your Applications folder
 3. Launch KnowMe — it will appear in your menu bar as **KnowMe**
 
@@ -104,7 +104,7 @@ Yes, completely free, with no ads and no in-app purchases.
 
 ## Support
 
-For questions, feedback, or issues, visit [usefultoys.me](https://usefultoys.me).
+For questions, feedback, or issues, open an issue on [GitHub](https://github.com/riandolo/KnowMe/issues).
 
 ---
 
