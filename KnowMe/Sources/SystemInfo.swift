@@ -3,7 +3,7 @@
 //  KnowMe
 //
 //  Created by Useful Toys
-//  Copyright © 2026 Useful Toys. All rights reserved.
+//  Copyright © 2026 Useful Toys
 //
 
 import Foundation

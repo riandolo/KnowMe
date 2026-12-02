@@ -109,4 +109,4 @@ For questions, feedback, or issues, open an issue on [GitHub](https://github.com
 ---
 
 *KnowMe is developed by Useful Toys.*
-*© 2026 Useful Toys. All rights reserved.*
+*© 2026 Useful Toys*

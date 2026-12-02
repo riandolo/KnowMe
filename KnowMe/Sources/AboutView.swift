@@ -3,7 +3,7 @@
 //  KnowMe
 //
 //  Created by Useful Toys
-//  Copyright © 2026 Useful Toys. All rights reserved.
+//  Copyright © 2026 Useful Toys
 //
 
 import SwiftUI
@@ -98,9 +98,9 @@ struct AboutView: View {
     private var copyrightString: String {
         let currentYear = Calendar.current.component(.year, from: Date())
         if currentYear > 2026 {
-            return "© 2026-\(currentYear) Useful Toys. All rights reserved."
+            return "© 2026-\(currentYear) Useful Toys"
         } else {
-            return "© 2026 Useful Toys. All rights reserved."
+            return "© 2026 Useful Toys"
         }
     }
 }

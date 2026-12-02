@@ -8,7 +8,7 @@ Internal reference for development, maintenance, and future work on KnowMe.
 
 KnowMe is a macOS menu bar utility built with Swift and SwiftUI. It gathers system information using native APIs (IOKit, SystemConfiguration, AppKit) and shell calls to `system_profiler`, and presents it in a menu bar popover and a full report window.
 
-- **Bundle identifier**: `com.usefultoys.KnowMe`
+- **Bundle identifier**: `me.usefultoys.KnowMe`
 - **Minimum macOS**: 13.5
 - **Architecture**: Universal Binary (Apple Silicon + Intel)
 - **Distribution**: Direct download from GitHub Releases (github.com/riandolo/KnowMe/releases), not currently App Store compatible (see [App Store Path](#app-store-path) below)
