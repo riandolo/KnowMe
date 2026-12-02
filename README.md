@@ -6,7 +6,7 @@
 
 KnowMe is a free macOS menu bar utility that shows everything about your Mac in one place: model, system, network, connected devices, displays and battery. No digging through System Information, Terminal or Disk Utility.
 
-Made by [Useful Toys](https://usefultoys.me).
+Made by Useful Toys.
 
 <p align="center"><img src="docs/screenshot.png" alt="KnowMe menu bar popover" width="300"></p>
 
