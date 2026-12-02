@@ -14,7 +14,7 @@ Made by [Useful Toys](https://usefultoys.me).
 
 - Menu bar popover with a quick summary: model, chip, RAM, year, catalog and serial number, macOS version, hostname, user, disk space, active network interfaces and IP
 - Full report window with Model, System, Network, Connected Devices (USB and Thunderbolt), Displays and Battery (health, cycles)
-- Print or export the report as PDF
+- Print or export the report as PDF (see a [sample report](docs/KnowMe-Sample-Report.pdf))
 - Everything is read locally. KnowMe never sends data over the network
 - Automatic updates via [Sparkle](https://github.com/sparkle-project/Sparkle)
 
