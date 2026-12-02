@@ -25,7 +25,7 @@ Made by Useful Toys.
 
 ## Download
 
-Builds are published on the [Releases](https://github.com/riandolo/KnowMe/releases) page. The first notarized release is coming soon; until then you can build KnowMe from source (see below).
+Download the latest signed and notarized build from the [Releases](https://github.com/riandolo/KnowMe/releases/latest) page, unzip it and drag **KnowMe** into your Applications folder. You can also build it from source (see below).
 
 ## Build from source
 
