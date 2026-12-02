@@ -35,7 +35,7 @@ KnowMe does not appear in the Dock. It lives quietly in your menu bar.
 Click **KnowMe** in the menu bar to see a quick summary:
 
 - Your Mac's model, chip, and RAM
-- Year and catalog number
+- Year, catalog number and serial number
 - macOS version
 - Hostname and logged-in user
 - Disk space (total and free)
