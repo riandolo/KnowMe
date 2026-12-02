@@ -8,7 +8,7 @@ KnowMe is a free macOS menu bar utility that shows everything about your Mac in 
 
 Made by [Useful Toys](https://usefultoys.me).
 
-<!-- Add a screenshot here, e.g. ![KnowMe](docs/screenshot.png) -->
+<p align="center"><img src="docs/screenshot.png" alt="KnowMe menu bar popover" width="300"></p>
 
 ## Features
 
