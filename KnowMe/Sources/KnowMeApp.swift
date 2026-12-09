@@ -7,20 +7,10 @@
 //
 
 import SwiftUI
-import Sparkle
 
 @main
 struct KnowMeApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
-    private let updaterController: SPUStandardUpdaterController
-
-    init() {
-        updaterController = SPUStandardUpdaterController(
-            startingUpdater: true,
-            updaterDelegate: nil,
-            userDriverDelegate: nil
-        )
-    }
 
     var body: some Scene {
         Settings { EmptyView() }

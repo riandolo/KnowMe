@@ -8,6 +8,7 @@
 
 import AppKit
 import SwiftUI
+import Sparkle
 
 @MainActor
 class AppDelegate: NSObject, NSApplicationDelegate {
@@ -16,6 +17,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     var popover: NSPopover!
     private var mainWindowController: NSWindowController?
     private var store = SystemInfoStore()
+
+    private let updaterController = SPUStandardUpdaterController(
+        startingUpdater: true,
+        updaterDelegate: nil,
+        userDriverDelegate: nil
+    )
 
     // MARK: - Launch
 
@@ -64,7 +71,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         popover.contentSize = NSSize(width: 320, height: 320)
         popover.behavior = .transient
         let hostingController = NSHostingController(
-            rootView: MenuBarView(onShowAll: showMainWindow, onShowAbout: showAboutWindow)
+            rootView: MenuBarView(
+                onShowAll: showMainWindow,
+                onShowAbout: showAboutWindow,
+                onCheckForUpdates: checkForUpdates
+            )
                 .environmentObject(store)
                 .preferredColorScheme(.light)
         )
@@ -80,6 +91,14 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         } else {
             popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
         }
+    }
+
+    // MARK: - Updates
+
+    func checkForUpdates() {
+        popover.performClose(nil)
+        NSApp.activate(ignoringOtherApps: true)
+        updaterController.checkForUpdates(nil)
     }
 
     // MARK: - Main Window

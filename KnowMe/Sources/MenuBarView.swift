@@ -22,6 +22,7 @@ private extension Color {
 struct MenuBarView: View {
     let onShowAll: () -> Void
     let onShowAbout: () -> Void
+    let onCheckForUpdates: () -> Void
     @EnvironmentObject var store: SystemInfoStore
 
     var body: some View {
@@ -114,6 +115,14 @@ struct MenuBarView: View {
 
             Button("About KnowMe") {
                 onShowAbout()
+            }
+            .buttonStyle(.plain)
+            .font(.body)
+            .foregroundColor(.primary)
+            .frame(maxWidth: .infinity)
+
+            Button("Check for Updates…") {
+                onCheckForUpdates()
             }
             .buttonStyle(.plain)
             .font(.body)
