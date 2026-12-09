@@ -13,9 +13,9 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>CFBundleVersion</key>
-	<string>1</string>
+	<string>2</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>13.5</string>
 	<key>LSUIElement</key>
@@ -31,6 +31,6 @@
 	<key>SUFeedURL</key>
 	<string>https://usefultoys.me/knowme-appcast.xml</string>
 	<key>SUPublicEDKey</key>
-	<string>bkrJLy9uu56thqKh6QZdlu58zQc5r70YCW+uyt0pAGA=</string>
+	<string>bkrJLy9uu56thqKh6QZdIu58zQc5r70YCW+uyt0pAGA=</string>
 </dict>
 </plist>
